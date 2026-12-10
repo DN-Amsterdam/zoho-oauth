@@ -1,11 +1,11 @@
 {
-    "name": "joytekmotion/zoho-oauth",
+    "name": "digitalnatives/zoho-oauth",
     "description": "This is a laravel package for Zoho Oauth Self Client. This can be used for generating access token and refresh token from your own Zoho account.",
     "type": "library",
     "require": {
         "php": "^8.1",
         "guzzlehttp/guzzle": "^7.2",
-        "illuminate/http":  "^10.0|^11.0"
+        "illuminate/http":  "^13.0"
     },
     "license": "MIT",
     "autoload": {
@@ -15,8 +15,9 @@
     },
     "authors": [
         {
-            "name": "Obinna Elvis Okechukwu",
-            "email": "dreamor47@gmail.com"
+            "name": "Ezra Pool",
+            "email": "ezra@digitalnatives.nl",
+            "role": "Developer"
         }
     ],
     "extra": {
